@@ -99,62 +99,74 @@
 
 ## 💼 Experience
 
-<table>
-  <tr>
-    <td width="70%"><b>Senior Software Engineer</b> · <a href="https://www.accorian.com">Accorian India</a></td>
-    <td align="right"><sub>Feb 2025 – Present · Bengaluru</sub></td>
-  </tr>
-  <tr>
-    <td colspan="2">
+<div align="center">
 
-- Led **3 core modules** of a GRC SaaS platform used by **30+ clients** (20–50 users each), including role-based user management separating client and internal admin access
-- Own the **Integrations** module (less manual evidence upload & configuration) and the **AI-powered Risk Management** module — **30% faster assessments**, adopted by 5 clients
-- Lead 1–3 engineers per feature, delivering **10+ features per module** on deadline
-- Maintain **60%+ test coverage**, code standards and reviews; AI-assisted workflows cut delivery time by **65%**
+| 📅 Period | 💼 Role | 🏢 Company | 📍 Location |
+| :--- | :--- | :--- | :--- |
+| **Feb 2025 – Present** | **Senior Software Engineer** | [Accorian India](https://www.accorian.com) | Bengaluru |
+| Jan 2024 – Feb 2025 | Software Developer | Appiness Interactive Pvt. Ltd. | Bengaluru |
+| Jan 2022 – Oct 2023 | Software Developer | Thinkonic Software Pvt. Ltd. | Nagpur |
+| Jan 2021 – Oct 2021 | Software Analyst | Capgemini | Mumbai |
 
-  </td>
-  </tr>
-  <tr>
-    <td width="70%"><b>Software Developer</b> · Appiness Interactive Pvt. Ltd.</td>
-    <td align="right"><sub>Jan 2024 – Feb 2025 · Bengaluru</sub></td>
-  </tr>
-  <tr>
-    <td colspan="2">
+</div>
 
-- Owned frontend of a client website on **Next.js, React.js & Sanity CMS** with a team of 4, pixel-matched to Figma
-- Raised **Web Vitals to 99%** and cut page load times by **60%** via caching, image optimisation and rendering strategy
-- Fixed critical production bugs, reducing support issues by **30%**; shipped 5 client features on schedule
+### 🔹 Senior Software Engineer · [Accorian India](https://www.accorian.com)
+<sub>📅 Feb 2025 – Present &nbsp;•&nbsp; 📍 Bengaluru, India &nbsp;•&nbsp; 🛡️ GRC SaaS Platform</sub>
 
-  </td>
-  </tr>
-  <tr>
-    <td width="70%"><b>Software Developer</b> · Thinkonic Software Pvt. Ltd.</td>
-    <td align="right"><sub>Jan 2022 – Oct 2023 · Nagpur</sub></td>
-  </tr>
-  <tr>
-    <td colspan="2">
+- 🧩 **Led 3 core modules** of a GRC SaaS platform used by **30+ clients** (20–50 users each), including role-based user management that separates client and internal admin access, built on secure application design.
+- 🔌 **Own the Integrations module**, reducing manual evidence uploads and configuration effort across client accounts.
+- 🤖 **Own the AI-powered Risk Management module**, cutting assessment time by **30%**, adopted by **5 clients**.
+- 👥 **Lead 1–3 engineers per feature**, delivering **10+ features per module** on deadline.
+- ✅ Maintain quality through code reviews, coding standards and **60%+ test coverage**; AI-assisted workflows (Claude Code, Cursor, Copilot) cut feature delivery time by **65%**.
 
-- Built a custom **component library** used across 2 projects — **70% more code reuse**, 20% faster UI builds
-- Drove **TDD with Jest & Cucumber** to 55% coverage, reducing production defects by **40%**
-- Refactored backend architecture, improving API response time by **60%**
+![MERN](https://img.shields.io/badge/MERN-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![RBAC](https://img.shields.io/badge/RBAC%20%26%20Security-1E293B?style=flat-square&logo=springsecurity&logoColor=white)
+![Integrations](https://img.shields.io/badge/Integrations-0EA5E9?style=flat-square&logo=databricks&logoColor=white)
+![AI Features](https://img.shields.io/badge/AI%20Features-D97757?style=flat-square&logo=claude&logoColor=white)
+![Team Lead](https://img.shields.io/badge/Team%20Lead-6366F1?style=flat-square&logo=githubsponsors&logoColor=white)
 
-  </td>
-  </tr>
-  <tr>
-    <td width="70%"><b>Software Analyst</b> · Capgemini</td>
-    <td align="right"><sub>Jan 2021 – Oct 2021 · Mumbai</sub></td>
-  </tr>
-  <tr>
-    <td colspan="2">
+### 🔹 Software Developer · Appiness Interactive Pvt. Ltd.
+<sub>📅 Jan 2024 – Feb 2025 &nbsp;•&nbsp; 📍 Bengaluru, India &nbsp;•&nbsp; 🌐 Client SaaS & Web</sub>
 
-- Improved application scalability by **50%** through cloud frameworks and infrastructure optimisation
-- Reduced infrastructure costs by **40%** using data-driven analysis
+- 🎨 **Owned frontend development** of a client website with a team of 4, turning client requirements and Figma designs into scalable, user-friendly interfaces.
+- ⚡ **Raised Web Vitals to 99%** and cut page load times by **60%** through caching, image optimisation and rendering-strategy improvements.
+- 🐞 Diagnosed and fixed critical production bugs, reducing support issues by **30%**.
+- 🤝 Partnered with design and QA to ship **5 client features** on schedule.
 
-  </td>
-  </tr>
-</table>
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Sanity](https://img.shields.io/badge/Sanity%20CMS-F03E2F?style=flat-square&logo=sanity&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Performance](https://img.shields.io/badge/Web%20Vitals-99%25-22C55E?style=flat-square&logo=lighthouse&logoColor=white)
 
-🎓 **B.E. Computer Engineering** — St. Vincent Pallotti College of Engineering & Technology, RTMNU, Nagpur *(2016 – 2020)*
+### 🔹 Software Developer · Thinkonic Software Pvt. Ltd.
+<sub>📅 Jan 2022 – Oct 2023 &nbsp;•&nbsp; 📍 Nagpur, India</sub>
+
+- 🧱 **Designed and built a custom component library** adopted across 2 projects — **70% more code reuse**, **20% faster** UI builds.
+- 🧪 **Drove test-driven development** with Jest and Cucumber to 55% coverage, reducing production defects by **40%**.
+- 🚀 **Refactored backend architecture**, improving API response time by **60%**.
+
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=flat-square&logo=cucumber&logoColor=white)
+![TDD](https://img.shields.io/badge/TDD-1E293B?style=flat-square)
+![Component Library](https://img.shields.io/badge/Component%20Library-6366F1?style=flat-square&logo=storybook&logoColor=white)
+
+### 🔹 Software Analyst · Capgemini
+<sub>📅 Jan 2021 – Oct 2021 &nbsp;•&nbsp; 📍 Mumbai, India</sub>
+
+- ☁️ Improved application scalability by **50%** through cloud frameworks and infrastructure optimisation.
+- 💰 Reduced infrastructure costs by **40%** using data-driven analysis while mitigating risk.
+- 🔍 Identified and resolved technology bottlenecks, improving system performance and reliability.
+
+![Cloud](https://img.shields.io/badge/Cloud-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Cost Optimisation](https://img.shields.io/badge/Cost%20Optimisation--40%25-22C55E?style=flat-square)
+
+---
+
+## 🎓 Education
+
+**Bachelor of Engineering, Computer Engineering** — St. Vincent Pallotti College of Engineering & Technology (RTMNU), Nagpur
+<sub>📅 Aug 2016 – Nov 2020</sub>
 
 ---
 
