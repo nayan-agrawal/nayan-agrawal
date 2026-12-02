@@ -29,11 +29,11 @@
 
 **Senior Full Stack Engineer** with **5+ years** of experience in JavaScript, specializing in the **MERN stack**. I own features in a **GRC SaaS product** from architecture to production — turning complex requirements into **fast, secure and maintainable software**, and working closely with product, design and DevOps to ship what users actually need.
 
-- 🏢 Currently **Senior Software Engineer** at **Accorian India**, leading core modules of a GRC SaaS platform
-- 🔐 Focused on **role-based access control**, secure application design and third-party **integrations**
-- 🤖 Building **AI-powered features** and shipping faster with **agentic, AI-assisted workflows**
-- 👥 Leading **1–3 engineers per feature**, reviewing code and setting coding standards
-- ⚡ Obsessed with performance — **99% Web Vitals** and **60% faster page loads** on production sites
+🏢 Currently **Senior Software Engineer** at **Accorian India**, leading core modules of a GRC SaaS platform<br />
+🔐 Focused on **role-based access control**, secure application design and third-party **integrations**<br />
+🤖 Building **AI-powered features** and shipping faster with **agentic, AI-assisted workflows**<br />
+👥 Leading **1–3 engineers per feature**, reviewing code and setting coding standards<br />
+⚡ Obsessed with performance — **99% Web Vitals** and **60% faster page loads** on production sites
 
 ---
 
@@ -113,11 +113,11 @@
 ### 🔹 Senior Software Engineer · [Accorian India](https://www.accorian.com)
 <sub>📅 Feb 2025 – Present &nbsp;•&nbsp; 📍 Bengaluru, India &nbsp;•&nbsp; 🛡️ GRC SaaS Platform</sub>
 
-- 🧩 **Led 3 core modules** of a GRC SaaS platform used by **30+ clients** (20–50 users each), including role-based user management that separates client and internal admin access, built on secure application design.
-- 🔌 **Own the Integrations module**, reducing manual evidence uploads and configuration effort across client accounts.
-- 🤖 **Own the AI-powered Risk Management module**, cutting assessment time by **30%**, adopted by **5 clients**.
-- 👥 **Lead 1–3 engineers per feature**, delivering **10+ features per module** on deadline.
-- ✅ Maintain quality through code reviews, coding standards and **60%+ test coverage**; AI-assisted workflows (Claude Code, Cursor, Copilot) cut feature delivery time by **65%**.
+🧩 **Led 3 core modules** of a GRC SaaS platform used by **30+ clients** (20–50 users each), including role-based user management that separates client and internal admin access, built on secure application design.<br />
+🔌 **Own the Integrations module**, reducing manual evidence uploads and configuration effort across client accounts.<br />
+🤖 **Own the AI-powered Risk Management module**, cutting assessment time by **30%**, adopted by **5 clients**.<br />
+👥 **Lead 1–3 engineers per feature**, delivering **10+ features per module** on deadline.<br />
+✅ Maintain quality through code reviews, coding standards and **60%+ test coverage**; AI-assisted workflows (Claude Code, Cursor, Copilot) cut feature delivery time by **65%**.
 
 ![MERN](https://img.shields.io/badge/MERN-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![RBAC](https://img.shields.io/badge/RBAC%20%26%20Security-1E293B?style=flat-square&logo=springsecurity&logoColor=white)
@@ -128,10 +128,10 @@
 ### 🔹 Software Developer · Appiness Interactive Pvt. Ltd.
 <sub>📅 Jan 2024 – Feb 2025 &nbsp;•&nbsp; 📍 Bengaluru, India &nbsp;•&nbsp; 🌐 Client SaaS & Web</sub>
 
-- 🎨 **Owned frontend development** of a client website with a team of 4, turning client requirements and Figma designs into scalable, user-friendly interfaces.
-- ⚡ **Raised Web Vitals to 99%** and cut page load times by **60%** through caching, image optimisation and rendering-strategy improvements.
-- 🐞 Diagnosed and fixed critical production bugs, reducing support issues by **30%**.
-- 🤝 Partnered with design and QA to ship **5 client features** on schedule.
+🎨 **Owned frontend development** of a client website with a team of 4, turning client requirements and Figma designs into scalable, user-friendly interfaces.<br />
+⚡ **Raised Web Vitals to 99%** and cut page load times by **60%** through caching, image optimisation and rendering-strategy improvements.<br />
+🐞 Diagnosed and fixed critical production bugs, reducing support issues by **30%**.<br />
+🤝 Partnered with design and QA to ship **5 client features** on schedule.
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -142,9 +142,9 @@
 ### 🔹 Software Developer · Thinkonic Software Pvt. Ltd.
 <sub>📅 Jan 2022 – Oct 2023 &nbsp;•&nbsp; 📍 Nagpur, India</sub>
 
-- 🧱 **Designed and built a custom component library** adopted across 2 projects — **70% more code reuse**, **20% faster** UI builds.
-- 🧪 **Drove test-driven development** with Jest and Cucumber to 55% coverage, reducing production defects by **40%**.
-- 🚀 **Refactored backend architecture**, improving API response time by **60%**.
+🧱 **Designed and built a custom component library** adopted across 2 projects — **70% more code reuse**, **20% faster** UI builds.<br />
+🧪 **Drove test-driven development** with Jest and Cucumber to 55% coverage, reducing production defects by **40%**.<br />
+🚀 **Refactored backend architecture**, improving API response time by **60%**.
 
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 ![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=flat-square&logo=cucumber&logoColor=white)
@@ -154,9 +154,9 @@
 ### 🔹 Software Analyst · Capgemini
 <sub>📅 Jan 2021 – Oct 2021 &nbsp;•&nbsp; 📍 Mumbai, India</sub>
 
-- ☁️ Improved application scalability by **50%** through cloud frameworks and infrastructure optimisation.
-- 💰 Reduced infrastructure costs by **40%** using data-driven analysis while mitigating risk.
-- 🔍 Identified and resolved technology bottlenecks, improving system performance and reliability.
+☁️ Improved application scalability by **50%** through cloud frameworks and infrastructure optimisation.<br />
+💰 Reduced infrastructure costs by **40%** using data-driven analysis while mitigating risk.<br />
+🔍 Identified and resolved technology bottlenecks, improving system performance and reliability.
 
 ![Cloud](https://img.shields.io/badge/Cloud-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Cost Optimisation](https://img.shields.io/badge/Cost%20Optimisation--40%25-22C55E?style=flat-square)

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500;700&display=block" rel="stylesheet" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1600px; height: 500px; background: transparent; }
+  .banner {
+    position: relative; width: 1600px; height: 500px; overflow: hidden;
+    border-radius: 24px;
+    background: radial-gradient(1200px 600px at 0% 0%, #12172b 0%, #0b0e1a 55%, #080a13 100%);
+    font-family: 'Inter', sans-serif; color: #e6e9f5;
+  }
+  /* grid */
+  .grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(148,163,184,0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148,163,184,0.07) 1px, transparent 1px);
+    background-size: 40px 40px;
+    mask-image: radial-gradient(900px 500px at 30% 50%, #000 30%, transparent 85%);
+  }
+  .glow { position: absolute; border-radius: 50%; filter: blur(90px); }
+  .g1 { width: 520px; height: 520px; left: -140px; top: -220px; background: rgba(14,165,233,0.35); }
+  .g2 { width: 560px; height: 560px; right: 120px; bottom: -330px; background: rgba(99,102,241,0.40); }
+  .g3 { width: 300px; height: 300px; right: -60px; top: -120px; background: rgba(217,119,87,0.22); }
+
+  .left { position: absolute; left: 84px; top: 0; bottom: 0; width: 760px; display: flex; flex-direction: column; justify-content: center; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 10px; align-self: flex-start;
+    font-family: 'JetBrains Mono', monospace; font-size: 15px; letter-spacing: 0.08em; color: #7dd3fc;
+    padding: 8px 14px; border: 1px solid rgba(125,211,252,0.28); border-radius: 999px; background: rgba(14,165,233,0.08);
+  }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 12px #22c55e; }
+  h1 {
+    margin-top: 22px; font-size: 92px; font-weight: 800; letter-spacing: -0.035em; line-height: 1;
+    background: linear-gradient(92deg, #f8fafc 0%, #c7d2fe 45%, #7dd3fc 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .role { margin-top: 18px; font-size: 30px; font-weight: 600; color: #e2e8f0; letter-spacing: -0.01em; }
+  .role span { color: #38bdf8; }
+  .tag { margin-top: 14px; font-size: 19px; font-weight: 400; color: #94a3b8; line-height: 1.5; }
+  .chips { margin-top: 28px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .chip {
+    font-family: 'JetBrains Mono', monospace; font-size: 14px; font-weight: 500; color: #cbd5e1;
+    padding: 7px 13px; border-radius: 10px; background: rgba(30,41,59,0.7); border: 1px solid rgba(148,163,184,0.18);
+  }
+  .chip b { font-weight: 700; }
+
+  /* editor card */
+  .card {
+    position: absolute; right: 84px; top: 50%; margin-top: -158px; width: 600px; height: 316px;
+    border-radius: 18px; background: rgba(15,19,36,0.82);
+    border: 1px solid rgba(148,163,184,0.18);
+    box-shadow: 0 30px 80px rgba(0,0,0,0.55), 0 0 0 1px rgba(99,102,241,0.08), inset 0 1px 0 rgba(255,255,255,0.04);
+    overflow: hidden; transform: perspective(1400px) rotateY(-7deg) rotateX(3deg);
+  }
+  .bar { height: 44px; display: flex; align-items: center; gap: 8px; padding: 0 18px; border-bottom: 1px solid rgba(148,163,184,0.12); background: rgba(2,6,23,0.4); }
+  .b { width: 12px; height: 12px; border-radius: 50%; }
+  .file { margin-left: 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #94a3b8; }
+  pre { padding: 22px 26px; font-family: 'JetBrains Mono', monospace; font-size: 17px; line-height: 1.72; color: #cbd5e1; }
+  .ln { color: #334155; display: inline-block; width: 28px; }
+  .k { color: #c084fc; } .v { color: #7dd3fc; } .s { color: #86efac; } .n { color: #fbbf24; } .p { color: #64748b; } .f { color: #f9a8d4; }
+  .cursor { display: inline-block; width: 9px; height: 19px; background: #38bdf8; vertical-align: -3px; margin-left: 2px; }
+  .border-top { position: absolute; left: 0; right: 0; top: 0; height: 2px; background: linear-gradient(90deg, transparent, #38bdf8, #818cf8, #d97757, transparent); opacity: 0.8; }
+</style>
+</head>
+<body>
+<div class="banner">
+  <div class="grid"></div>
+  <div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
+  <div class="border-top"></div>
+
+  <div class="left">
+    <div class="eyebrow"><span class="dot"></span>BUILDING SECURE SAAS · BENGALURU, IN</div>
+    <h1>Nayan Agrawal</h1>
+    <div class="role">Senior Full Stack Engineer <span>·</span> MERN Specialist</div>
+    <div class="tag">5+ years turning complex requirements into fast, secure SaaS.</div>
+    <div class="chips">
+      <div class="chip">React</div><div class="chip">Next.js</div><div class="chip">Node.js</div>
+      <div class="chip">TypeScript</div><div class="chip">MongoDB</div><div class="chip">AWS</div>
+      <div class="chip">✦ AI-Assisted Eng</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="bar">
+      <div class="b" style="background:#ff5f57"></div><div class="b" style="background:#febc2e"></div><div class="b" style="background:#28c840"></div>
+      <div class="file">nayan.ts</div>
+    </div>
+<pre><span class="ln">1</span><span class="k">const</span> <span class="v">nayan</span> <span class="p">=</span> <span class="p">{</span>
+<span class="ln">2</span>  role<span class="p">:</span> <span class="s">"Senior Software Engineer"</span><span class="p">,</span>
+<span class="ln">3</span>  experience<span class="p">:</span> <span class="s">"5+ years"</span><span class="p">,</span>
+<span class="ln">4</span>  stack<span class="p">:</span> <span class="p">[</span><span class="s">"Mongo"</span><span class="p">,</span> <span class="s">"Express"</span><span class="p">,</span> <span class="s">"React"</span><span class="p">,</span> <span class="s">"Node"</span><span class="p">],</span>
+<span class="ln">5</span>  focus<span class="p">:</span> <span class="p">[</span><span class="s">"GRC SaaS"</span><span class="p">,</span> <span class="s">"Security"</span><span class="p">,</span> <span class="s">"AI"</span><span class="p">],</span>
+<span class="ln">6</span>  webVitals<span class="p">:</span> <span class="n">99</span><span class="p">,</span>
+<span class="ln">7</span>  <span class="f">ship</span><span class="p">: () =&gt;</span> <span class="s">"fast · secure · maintainable"</span><span class="p">,</span>
+<span class="ln">8</span><span class="p">};</span><span class="cursor"></span></pre>
+  </div>
+</div>
+</body>
+</html>
